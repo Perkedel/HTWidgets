@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name" translatable="false">HTWidgets</string>
+    <string name="gadget_SimpleCounter">anCounter</string>
+</resources>

@@ -1,0 +1,136 @@
+[versions]
+accompanistSystemuicontroller = "0.36.0"
+agp = "8.13.0"
+kotlin = "2.2.20"
+coreKtx = "1.17.0"
+batterystatslibrary = "1.0.0"
+coilCompose = "3.3.0"
+coilNetworkOkhttp = "3.3.0"
+coilSvg = "3.3.0"
+composeXr = "1.0.0-alpha05" # lock! ~~larger requires minSDK up~~ fuck you Google! ;  dependencies for largers not found
+junit = "4.13.2"
+junitVersion = "1.3.0"
+espressoCore = "3.7.0"
+lifecycleRuntimeKtx = "2.9.4"
+activityCompose = "1.11.0"
+composeBom = "2025.09.01"
+glance = "1.2.0-beta01" # lock! larger requires minSDK up. was 1.2.0-alpha01
+glanceAppwidget = "1.2.0-beta01" # lock! larger requires minSDK up. was 1.2.0-alpha01
+gson = "2.13.2"
+guava = "33.5.0-android"
+happyfresh = "1.5.5"
+leanback = "1.2.0"
+glide = "5.0.5"
+appcompat = "1.7.1"
+material = "1.13.0"
+constraintlayout = "2.2.1"
+lifecycleLivedataKtx = "2.9.4"
+lifecycleViewmodelKtx = "2.9.4"
+navigationCompose = "2.9.5"
+navigationFragmentKtx = "2.9.5"
+navigationUiKtx = "2.9.5"
+retrofit = "3.0.0"
+tvFoundation = "1.0.0-alpha12"
+xicon_pack_z = "1.1.1"
+composeMaterial3 = "1.5.2"
+adaptiveNavigationSuite = "1.4.0"
+material3-adaptive = "1.1.0"
+cascade = "2.3.0"
+koin = "4.1.1"
+uiTextGoogleFonts = "1.9.2"
+foundationDesktop = "1.7.0"
+reorderable = "3.0.0"
+material-icons-extended = "1.7.8"
+jsontree = "2.5.0"
+kotlinxSerialization = "2.2.20"
+kotlinxSerializationJson = "1.9.0"
+library = "1.1.1"
+lazycolumns = "0.3.7"
+lazycolumnscrollbar = "2.2.0"
+kryptoprefs = "0.4.3"
+kryptoprefsGson = "0.4.3"
+composescrollbars = "1.4.0"
+datastore = "1.1.7"
+datastorePreferences = "1.1.7"
+documentfile = "1.1.0"
+
+[libraries]
+accompanist-adaptive = { module = "com.google.accompanist:accompanist-adaptive" }
+accompanist-drawablepainter = { module = "com.google.accompanist:accompanist-drawablepainter" }
+accompanist-permissions = { module = "com.google.accompanist:accompanist-permissions" }
+accompanist-systemuicontroller = { module = "com.google.accompanist:accompanist-systemuicontroller", version.ref = "accompanistSystemuicontroller" }
+androidx-compose = { module = "androidx.xr.compose:compose", version.ref = "composeXr" }
+androidx-compose-testing = { module = "androidx.xr.compose:compose-testing", version.ref = "composeXr" }
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+androidx-datastore = { module = "androidx.datastore:datastore", version.ref = "datastore" }
+androidx-datastore-preferences = { module = "androidx.datastore:datastore-preferences", version.ref = "datastorePreferences" }
+androidx-datastore-preferences-core = { module = "androidx.datastore:datastore-preferences-core", version.ref = "datastorePreferences" }
+androidx-documentfile = { module = "androidx.documentfile:documentfile", version.ref = "documentfile" }
+androidx-glance = { module = "androidx.glance:glance", version.ref = "glance" }
+androidx-glance-appwidget = { module = "androidx.glance:glance-appwidget", version.ref = "glanceAppwidget" }
+androidx-glance-preview = {module = "androidx.glance:glance-preview", version.ref = "glance"}
+androidx-lifecycle-viewmodel-compose = { module = "androidx.lifecycle:lifecycle-viewmodel-compose", version.ref = "lifecycleRuntimeKtx" }
+androidx-material-icons-extended = { module = "androidx.compose.material:material-icons-extended", version.ref = "material-icons-extended" }
+androidx-navigation-compose = { module = "androidx.navigation:navigation-compose", version.ref = "navigationCompose" }
+androidx-tv-foundation = { module = "androidx.tv:tv-foundation", version.ref = "tvFoundation" }
+batterystatslibrary = { module = "com.github.lvabarajithan:batterystatslibrary", version.ref = "batterystatslibrary" }
+cascade = { module = "me.saket.cascade:cascade", version.ref = "cascade" }
+cascade-compose = { module = "me.saket.cascade:cascade-compose", version.ref = "cascade" }
+coil-compose = { module = "io.coil-kt.coil3:coil-compose", version.ref = "coilCompose" }
+coil-network-okhttp = { module = "io.coil-kt.coil3:coil-network-okhttp", version.ref = "coilNetworkOkhttp" }
+coil-svg = { module = "io.coil-kt.coil3:coil-svg", version.ref = "coilSvg" }
+composescrollbars = { module = "com.github.GIGAMOLE:ComposeScrollbars", version.ref = "composescrollbars" }
+gson = { module = "com.google.code.gson:gson", version.ref = "gson" }
+guava = { module = "com.google.guava:guava", version.ref = "guava" }
+happyrouter = { module = "com.github.happyfresh.HappySupportAndroid:happyrouter", version.ref = "happyfresh" }
+happyrouter-processor = { module = "com.github.happyfresh.HappySupportAndroid:happyrouter-processor", version.ref = "happyfresh" }
+happysupport = { module = "com.github.happyfresh.HappySupportAndroid:happysupport", version.ref = "happyfresh" }
+happysupport-kotlinextentions = { module = "com.github.happyfresh.HappySupportAndroid:happysupport-kotlinextentions", version.ref = "happyfresh" }
+happytracker = { module = "com.github.happyfresh.HappySupportAndroid:happytracker", version.ref = "happyfresh" }
+jsontree = { module = "com.sebastianneubauer.jsontree:jsontree", version.ref = "jsontree" }
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+androidx-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
+androidx-espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
+androidx-lifecycle-runtime-ktx = { group = "androidx.lifecycle", name = "lifecycle-runtime-ktx", version.ref = "lifecycleRuntimeKtx" }
+androidx-activity-compose = { group = "androidx.activity", name = "activity-compose", version.ref = "activityCompose" }
+androidx-compose-bom = { group = "androidx.compose", name = "compose-bom", version.ref = "composeBom" }
+androidx-ui = { group = "androidx.compose.ui", name = "ui" }
+androidx-ui-graphics = { group = "androidx.compose.ui", name = "ui-graphics" }
+androidx-ui-tooling = { group = "androidx.compose.ui", name = "ui-tooling" }
+androidx-ui-tooling-preview = { group = "androidx.compose.ui", name = "ui-tooling-preview" }
+androidx-ui-test-manifest = { group = "androidx.compose.ui", name = "ui-test-manifest" }
+androidx-ui-test-junit4 = { group = "androidx.compose.ui", name = "ui-test-junit4" }
+androidx-material3 = { group = "androidx.compose.material3", name = "material3" }
+androidx-leanback = { group = "androidx.leanback", name = "leanback", version.ref = "leanback" }
+glide = { group = "com.github.bumptech.glide", name = "glide", version.ref = "glide" }
+androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+koin-androidx-compose = { module = "io.insert-koin:koin-androidx-compose", version.ref = "koin" }
+kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "kotlinxSerializationJson" }
+kryptoprefs = { module = "com.github.rumboalla.KryptoPrefs:kryptoprefs", version.ref = "kryptoprefs" }
+kryptoprefs-gson = { module = "com.github.rumboalla.KryptoPrefs:kryptoprefs-gson", version.ref = "kryptoprefsGson" }
+lazycolumns = { module = "com.github.BILLyTheLiTTle:LazyColumns", version.ref = "lazycolumns" }
+lazycolumnscrollbar = { module = "com.github.nanihadesuka:LazyColumnScrollbar", version.ref = "lazycolumnscrollbar" }
+library = { module = "me.zhanghai.compose.preference:library", version.ref = "library" }
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+androidx-constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
+androidx-lifecycle-livedata-ktx = { group = "androidx.lifecycle", name = "lifecycle-livedata-ktx", version.ref = "lifecycleLivedataKtx" }
+androidx-lifecycle-viewmodel-ktx = { group = "androidx.lifecycle", name = "lifecycle-viewmodel-ktx", version.ref = "lifecycleViewmodelKtx" }
+androidx-navigation-fragment-ktx = { group = "androidx.navigation", name = "navigation-fragment-ktx", version.ref = "navigationFragmentKtx" }
+androidx-navigation-ui-ktx = { group = "androidx.navigation", name = "navigation-ui-ktx", version.ref = "navigationUiKtx" }
+retrofit = { module = "com.squareup.retrofit2:retrofit", version.ref = "retrofit" }
+ui-tooling-preview = { module = "androidx.compose.ui:ui-tooling-preview" }
+xicon_pack_z = { module = "br.com.devsrsouza.compose.icons:{ICON_PACK}", version.ref = "xicon_pack_z" }
+androidx-compose-material3 = { group = "androidx.wear.compose", name = "compose-material3", version.ref = "composeMaterial3" }
+androidx-compose-material3-adaptive-navigation = { module = "androidx.compose.material3.adaptive:adaptive-navigation", version.ref = "material3-adaptive" }
+androidx-compose-material3-adaptive-navigation-suite = { module = "androidx.compose.material3:material3-adaptive-navigation-suite", version.ref = "adaptiveNavigationSuite" }
+androidx-ui-text-google-fonts = { group = "androidx.compose.ui", name = "ui-text-google-fonts", version.ref = "uiTextGoogleFonts" }
+androidx-foundation-desktop = { group = "androidx.compose.foundation", name = "foundation-desktop", version.ref = "foundationDesktop" }
+reorderable = { module = "sh.calvin.reorderable:reorderable", version.ref = "reorderable" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+#kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+kotlin-serialization = {id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlinxSerialization"}
+compose-compiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+
